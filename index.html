@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 1</title>
+</head>
+<body>
+    <p id="add"></p>
+    <p id="subtract"></p>
+    <p id="multiply"></p>
+    <p id="divide"></p>
+
+
+    <script>
+        var a, b, c, d, x, y;
+        //Enter the values in x and y.
+        x = 5;
+        y = 2;
+        a = x + y
+        b = x - y
+        c = x * y
+        d = x / y
+
+        document.getElementById("add").innerHTML = x + " + " + y + " = " + a
+        document.getElementById("subtract").innerHTML = x + " - " + y + " = " + b
+        document.getElementById("multiply").innerHTML = x + " * " + y + " = " + c
+        document.getElementById("divide").innerHTML = x + " / " + y + " = " + d
+    </script>
+</body>
+</html>
